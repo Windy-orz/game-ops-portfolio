@@ -22,18 +22,26 @@ game-ops-portfolio/
 ├── README.md
 │
 ├── project_01_yanyun/                    # 燕云十六声运营数据分析
-│   ├── 项目论文_燕云十六声.md            # 完整论文（8章 + 附录）
 │   ├── 作品集_燕云十六声.pptx            # 10 页 PPT 作品集
-│   ├── module_a_taptap/                  # TapTap 舆情危机分析（爬虫+LLM标注+分析+Kappa验证）
-│   ├── module_b_comparison/              # 跨平台对比（SQL+Python+图表）
-│   └── module_c_steam_sql/               # Steam 运营数据库（DDL+10条SQL+合成数据）
+│   ├── module_a_taptap/                  # TapTap 舆情分析（爬虫/LLM标注/分析/Kappa验证）
+│   │   ├── scripts/                      # 5 个 Python 脚本
+│   │   ├── charts/                       # 关键图表
+│   │   ├── data/                         # 200 条脱敏样本
+│   │   └── report/                       # 汇报文档
+│   ├── module_b_comparison/              # 跨平台对比
+│   │   ├── sql/                          # PERCENTILE_CONT + LAG 核心 SQL
+│   │   ├── scripts/                      # 数据提取 + 对比分析
+│   │   ├── charts/                       # 对比图表
+│   │   └── report/                       # 对比分析报告
+│   └── module_c_steam_sql/               # Steam 运营数据库
+│       ├── sql/                          # DDL + 留存/Cohort + RFM
+│       ├── scripts/                      # 采集/导入/合成/分析共 7 个脚本
+│       └── report/                       # 分析报告
 │
 ├── project_02_wuqi/                      # 无期迷途运营设计拆解
-│   ├── 项目论文_无期迷途拆解.md          # 完整论文（6章）
 │   └── 无期迷途拆解.pdf                  # 6 页拆解 PPT
 │
 └── project_03_news/                      # 行业资讯自动化管道
-    ├── 项目论文_行业资讯自动化管道.md     # 完整论文（6章）
     ├── scripts/                          # 核心管道脚本（daily + pipeline + prompts）
     └── config/                           # 信息源配置 + NPC 编辑角色设定
 ```
