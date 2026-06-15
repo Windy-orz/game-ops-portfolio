@@ -1,0 +1,23 @@
+# 密钥与密码
+.env
+*.env
+DEEPSEEK_API_KEY
+
+# 原始数据（隐私 + 平台ToS）
+**/data/sentiment_full_llm.csv
+**/data/燕云十六声_TapTap评论_*.csv
+**/data/*_raw/
+**/data/reviews_raw/
+**/data/manual_annotation_template.csv
+**/data/manual_annotation_completed.csv
+
+# 临时文件
+__pycache__/
+*.pyc
+*.zip
+*_img_base64.py
+fix_quotes.py
+
+# 构建产物
+build_*.py
+*.html
