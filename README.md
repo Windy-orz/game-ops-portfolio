@@ -72,7 +72,7 @@ game-ops-portfolio/
 ## 数据说明
 
 - **TapTap 评论数据**：100% 真实，通过 DrissionPage 爬虫采集。repo 中提供 200 条脱敏样本（已移除用户名），完整数据因隐私原因未公开
-- **Steam 评论数据**：100% 真实，通过 Steam 公开 API 分层抽样采集。repo 中提供 50 条样本
+- **Steam 评论数据**：100% 真实，通过 Steam 公开 API 全窗口采集（V1.0-V1.7，每版本覆盖完整窗口），在版本内部进行分层随机抽样（按语言分层、保持正负比例）。采集脚本：`module_c_steam_sql/scripts/fetch_reviews_v2.py`，抽样脚本：`sample_reviews.py`
 - **行为/付费数据**：基于行业参数模拟生成（对数正态 + 帕累托分布），仅用于展示 SQL 分析方法论
 - **所有 API 密钥与数据库密码**：已通过 .gitignore 排除
 
