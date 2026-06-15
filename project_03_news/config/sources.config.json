@@ -1,0 +1,1174 @@
+[
+  {
+    "id": "techcrunch-ai",
+    "name": "TechCrunch AI",
+    "type": "rss",
+    "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+    "industry": "ai",
+    "category": "ai-wire",
+    "enabled": true,
+    "tier": 1
+  },
+  {
+    "id": "reuters-tech",
+    "name": "Reuters Technology",
+    "type": "rss",
+    "url": "https://www.reuters.com/technology/rss",
+    "industry": "ai",
+    "category": "ai-wire",
+    "enabled": false,
+    "tier": 1
+  },
+  {
+    "id": "bloomberg-tech",
+    "name": "Bloomberg Technology",
+    "type": "rss",
+    "url": "https://feeds.bloomberg.com/technology/news.rss",
+    "industry": "ai",
+    "category": "ai-wire",
+    "enabled": true,
+    "tier": 1
+  },
+  {
+    "id": "the-information",
+    "name": "The Information",
+    "type": "scrape",
+    "url": "https://www.theinformation.com/",
+    "industry": "ai",
+    "category": "ai-wire",
+    "enabled": false,
+    "tier": 1
+  },
+  {
+    "id": "the-batch",
+    "name": "The Batch (Andrew Ng)",
+    "type": "rss",
+    "url": "https://www.deeplearning.ai/feed/",
+    "industry": "ai",
+    "category": "ai-industry-media",
+    "enabled": false,
+    "config": {
+      "useCurl": "true",
+      "note": "原 /feed/ → /the-batch/rss/ → 现 /feed/ (WordPress 标准路径)"
+    },
+    "tier": 2
+  },
+  {
+    "id": "ai-weekly",
+    "name": "AI Weekly",
+    "type": "rss",
+    "url": "https://aiweekly.co/feed",
+    "industry": "ai",
+    "category": "ai-industry-media",
+    "enabled": true,
+    "tier": 3
+  },
+  {
+    "id": "turing-wire",
+    "name": "Turing Wire",
+    "type": "rss",
+    "url": "https://turingwire.com/feed/",
+    "industry": "ai",
+    "category": "ai-industry-media",
+    "enabled": false,
+    "tier": 3
+  },
+  {
+    "id": "arxiv-ai",
+    "name": "arXiv AI",
+    "type": "rss",
+    "url": "https://rss.arxiv.org/rss/cs.AI",
+    "industry": "ai",
+    "category": "ai-research",
+    "enabled": true,
+    "config": {
+      "note": "arXiv 官方 RSS，限取最近 20 篇避免淹没流水线",
+      "maxItems": "50"
+    },
+    "tier": 2
+  },
+  {
+    "id": "paperswithcode",
+    "name": "Papers with Code",
+    "type": "api",
+    "url": "https://paperswithcode.com/api/v1/papers/",
+    "industry": "ai",
+    "category": "ai-research",
+    "enabled": false,
+    "tier": 3
+  },
+  {
+    "id": "huggingface-papers",
+    "name": "HuggingFace Daily Papers",
+    "type": "api",
+    "url": "https://huggingface.co/api/daily_papers",
+    "industry": "ai",
+    "category": "ai-research",
+    "enabled": true,
+    "config": {
+      "note": "专用 fetcher，AI 关键词过滤后取前 15 篇"
+    },
+    "tier": 2
+  },
+  {
+    "id": "stanford-ai-index",
+    "name": "Stanford AI Index",
+    "type": "api",
+    "url": "https://aiindex.stanford.edu/",
+    "industry": "ai",
+    "category": "ai-research",
+    "enabled": false,
+    "tier": 3
+  },
+  {
+    "id": "hackernews",
+    "name": "Hacker News",
+    "type": "api",
+    "url": "https://hacker-news.firebaseio.com/v0/topstories.json",
+    "industry": "ai",
+    "category": "ai-community",
+    "enabled": true,
+    "tier": 3
+  },
+  {
+    "id": "reddit-localllama",
+    "name": "r/LocalLLaMA",
+    "type": "rss",
+    "url": "https://www.reddit.com/r/LocalLLaMA/.rss",
+    "industry": "ai",
+    "category": "ai-community",
+    "enabled": false,
+    "tier": 3
+  },
+  {
+    "id": "venturebeat-ai",
+    "name": "VentureBeat AI",
+    "type": "rss",
+    "url": "https://venturebeat.com/category/ai/feed/",
+    "industry": "ai",
+    "category": "ai-business",
+    "enabled": true,
+    "tier": 2
+  },
+  {
+    "id": "jiqizhixin",
+    "name": "机器之心",
+    "type": "rss",
+    "url": "https://www.jiqizhixin.com/rss",
+    "industry": "ai",
+    "category": "ai-business",
+    "enabled": false,
+    "tier": 2
+  },
+  {
+    "id": "qbitai",
+    "name": "量子位",
+    "type": "rss",
+    "url": "https://www.qbitai.com/feed",
+    "industry": "ai",
+    "category": "ai-business",
+    "enabled": true,
+    "tier": 2
+  },
+  {
+    "id": "theverge-ai",
+    "name": "The Verge AI",
+    "type": "rss",
+    "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+    "industry": "ai",
+    "category": "ai-business",
+    "enabled": true,
+    "tier": 2
+  },
+  {
+    "id": "openai-blog",
+    "name": "OpenAI Blog",
+    "type": "rss",
+    "url": "https://openai.com/blog/rss.xml",
+    "industry": "ai",
+    "category": "ai-blog",
+    "enabled": true,
+    "tier": 2,
+    "config": {
+      "maxItems": "50"
+    }
+  },
+  {
+    "id": "deepmind-blog",
+    "name": "DeepMind Blog",
+    "type": "rss",
+    "url": "https://deepmind.google/blog/feed/",
+    "industry": "ai",
+    "category": "ai-blog",
+    "enabled": true,
+    "tier": 2
+  },
+  {
+    "id": "anthropic-blog",
+    "name": "Anthropic Blog",
+    "type": "rss",
+    "url": "https://www.anthropic.com/feed.xml",
+    "industry": "ai",
+    "category": "ai-blog",
+    "enabled": false,
+    "config": {
+      "useCurl": "true",
+      "note": "原 /blog/rss.xml → /feed → 现 /feed.xml"
+    },
+    "tier": 2
+  },
+  {
+    "id": "huggingface-blog",
+    "name": "HuggingFace Blog",
+    "type": "rss",
+    "url": "https://huggingface.co/blog/feed.xml",
+    "industry": "ai",
+    "category": "ai-blog",
+    "enabled": true,
+    "tier": 2,
+    "config": {
+      "maxItems": "50"
+    }
+  },
+  {
+    "id": "mit-tech-review-ai",
+    "name": "MIT Tech Review AI",
+    "type": "rss",
+    "url": "https://www.technologyreview.com/feed/",
+    "industry": "ai",
+    "category": "ai-blog",
+    "enabled": true,
+    "tier": 1
+  },
+  {
+    "id": "meta-ai-blog",
+    "name": "Meta AI Blog",
+    "type": "rss",
+    "url": "https://ai.meta.com/blog/rss/",
+    "industry": "ai",
+    "category": "ai-blog",
+    "enabled": false,
+    "config": {
+      "useCurl": "true",
+      "note": "Meta CDN 可能拦截 Node.js fetch TLS 指纹"
+    },
+    "tier": 2
+  },
+  {
+    "id": "producthunt-ai",
+    "name": "Product Hunt AI",
+    "type": "rss",
+    "url": "https://www.producthunt.com/feed?category=artificial-intelligence",
+    "industry": "ai",
+    "category": "ai-business",
+    "enabled": true,
+    "tier": 3
+  },
+  {
+    "id": "36kr-ai",
+    "name": "36氪 AI",
+    "type": "rss",
+    "url": "https://36kr.com/feed",
+    "industry": "ai",
+    "category": "ai-business",
+    "enabled": true,
+    "tier": 2
+  },
+  {
+    "id": "github-trending-ai",
+    "name": "GitHub Trending AI",
+    "type": "scrape",
+    "url": "https://github.com/trending/python?since=daily",
+    "industry": "ai",
+    "category": "ai-open-source",
+    "enabled": false,
+    "tier": 3
+  },
+  {
+    "id": "import-ai",
+    "name": "Import AI (Jack Clark)",
+    "type": "rss",
+    "url": "https://importai.substack.com/feed",
+    "industry": "ai",
+    "category": "ai-industry-media",
+    "enabled": false,
+    "tier": 3
+  },
+  {
+    "id": "marktechpost",
+    "name": "MarkTechPost",
+    "type": "rss",
+    "url": "https://www.marktechpost.com/feed/",
+    "industry": "ai",
+    "category": "ai-industry-media",
+    "enabled": false,
+    "config": {
+      "useCurl": "true"
+    },
+    "tier": 3
+  },
+  {
+    "id": "arstechnica-ai",
+    "name": "Ars Technica AI",
+    "type": "rss",
+    "url": "https://feeds.arstechnica.com/arstechnica/ai",
+    "industry": "ai",
+    "category": "ai-business",
+    "enabled": false,
+    "config": {
+      "useCurl": "true",
+      "note": "FeedBurner 不稳定时 curl 备用"
+    },
+    "tier": 1
+  },
+  {
+    "id": "gamesindustry",
+    "name": "GamesIndustry.biz",
+    "type": "rss",
+    "url": "https://www.gamesindustry.biz/feed",
+    "industry": "gaming",
+    "category": "gaming-wire",
+    "enabled": true,
+    "tier": 1
+  },
+  {
+    "id": "gamedeveloper",
+    "name": "Game Developer",
+    "type": "rss",
+    "url": "https://www.gamedeveloper.com/feed",
+    "industry": "gaming",
+    "category": "gaming-wire",
+    "enabled": false,
+    "config": {
+      "useCurl": "true"
+    },
+    "tier": 1
+  },
+  {
+    "id": "pocketgamer-biz",
+    "name": "PocketGamer.biz",
+    "type": "rss",
+    "url": "https://www.pocketgamer.biz/feed/news/",
+    "industry": "gaming",
+    "category": "gaming-biz",
+    "enabled": false,
+    "tier": 2
+  },
+  {
+    "id": "eurogamer",
+    "name": "Eurogamer.net",
+    "type": "rss",
+    "url": "https://www.eurogamer.net/feed",
+    "industry": "gaming",
+    "category": "gaming-wire",
+    "enabled": true,
+    "tier": 1
+  },
+  {
+    "id": "polygon",
+    "name": "Polygon",
+    "type": "rss",
+    "url": "https://www.polygon.com/rss/index.xml",
+    "industry": "gaming",
+    "category": "gaming-wire",
+    "enabled": true,
+    "config": {
+      "useCurl": "true"
+    },
+    "tier": 2
+  },
+  {
+    "id": "kotaku",
+    "name": "Kotaku",
+    "type": "rss",
+    "url": "https://kotaku.com/rss",
+    "industry": "gaming",
+    "category": "gaming-wire",
+    "enabled": true,
+    "config": {
+      "useCurl": "true"
+    },
+    "tier": 2
+  },
+  {
+    "id": "pcgamer",
+    "name": "PC Gamer",
+    "type": "rss",
+    "url": "https://www.pcgamer.com/rss/",
+    "industry": "gaming",
+    "category": "gaming-wire",
+    "enabled": true,
+    "tier": 2
+  },
+  {
+    "id": "rockpapershotgun",
+    "name": "Rock Paper Shotgun",
+    "type": "rss",
+    "url": "https://www.rockpapershotgun.com/feed",
+    "industry": "gaming",
+    "category": "gaming-wire",
+    "enabled": true,
+    "tier": 3
+  },
+  {
+    "id": "vg247",
+    "name": "VG247",
+    "type": "rss",
+    "url": "https://www.vg247.com/feed",
+    "industry": "gaming",
+    "category": "gaming-wire",
+    "enabled": true,
+    "tier": 3
+  },
+  {
+    "id": "nichegamer",
+    "name": "Niche Gamer",
+    "type": "rss",
+    "url": "https://nichegamer.com/feed/",
+    "industry": "gaming",
+    "category": "gaming-wire",
+    "enabled": true,
+    "config": {
+      "useCurl": "true"
+    },
+    "tier": 3
+  },
+  {
+    "id": "siliconera",
+    "name": "Siliconera",
+    "type": "rss",
+    "url": "https://www.siliconera.com/feed/",
+    "industry": "gaming",
+    "category": "gaming-wire",
+    "enabled": true,
+    "config": {
+      "useCurl": "true"
+    },
+    "tier": 3
+  },
+  {
+    "id": "reddit-games",
+    "name": "Reddit r/Games",
+    "type": "rss",
+    "url": "https://www.reddit.com/r/Games/.rss",
+    "industry": "gaming",
+    "category": "gaming-community",
+    "enabled": false,
+    "tier": 3
+  },
+  {
+    "id": "reddit-gaming",
+    "name": "Reddit r/gaming",
+    "type": "rss",
+    "url": "https://www.reddit.com/r/gaming/.rss",
+    "industry": "gaming",
+    "category": "gaming-community",
+    "enabled": false,
+    "tier": 3
+  },
+  {
+    "id": "youxituoluo",
+    "name": "游戏陀螺",
+    "type": "scrape",
+    "url": "https://www.youxituoluo.com/",
+    "industry": "gaming",
+    "category": "gaming-cn-media",
+    "enabled": true,
+    "tier": 3
+  },
+  {
+    "id": "youxixinzhi",
+    "name": "游戏新知",
+    "type": "scrape",
+    "url": "https://www.youxixinzhi.com/",
+    "industry": "gaming",
+    "category": "gaming-cn-media",
+    "enabled": false,
+    "tier": 3
+  },
+  {
+    "id": "tencent-game-edu",
+    "name": "腾讯游戏学堂",
+    "type": "scrape",
+    "url": "https://gameinstitute.tencent.com/",
+    "industry": "gaming",
+    "category": "gaming-dev",
+    "enabled": false,
+    "tier": 3
+  },
+  {
+    "id": "tencent-news-game",
+    "name": "腾讯新闻游戏",
+    "type": "rss",
+    "url": "https://rsshub.app/tencent/news/game",
+    "industry": "gaming",
+    "category": "gaming-cn-media",
+    "enabled": false,
+    "tier": 3
+  },
+  {
+    "id": "netease-news-game",
+    "name": "网易新闻游戏",
+    "type": "rss",
+    "url": "https://rsshub.app/netease/news/game",
+    "industry": "gaming",
+    "category": "gaming-cn-media",
+    "enabled": false,
+    "tier": 3
+  },
+  {
+    "id": "gameres",
+    "name": "GameRes 游资网",
+    "type": "rss",
+    "url": "https://www.gameres.com/rss.xml",
+    "industry": "gaming",
+    "category": "gaming-cn-media",
+    "enabled": false,
+    "tier": 3
+  },
+  {
+    "id": "sensortower-blog",
+    "name": "Sensor Tower Blog",
+    "type": "scrape",
+    "url": "https://sensortower.com/blog",
+    "industry": "gaming",
+    "category": "gaming-biz",
+    "enabled": false,
+    "tier": 3
+  },
+  {
+    "id": "aftermath",
+    "name": "Aftermath",
+    "type": "rss",
+    "url": "https://aftermath.site/feed",
+    "industry": "gaming",
+    "category": "gaming-investigate",
+    "enabled": true,
+    "tier": 3
+  },
+  {
+    "id": "chuapp",
+    "name": "触乐",
+    "type": "rss",
+    "url": "https://www.chuapp.com/feed",
+    "industry": "gaming",
+    "category": "gaming-cn-media",
+    "enabled": true,
+    "tier": 2
+  },
+  {
+    "id": "yystv",
+    "name": "游研社",
+    "type": "rss",
+    "url": "https://www.yystv.cn/rss/feed",
+    "industry": "gaming",
+    "category": "gaming-cn-media",
+    "enabled": true,
+    "tier": 2
+  },
+  {
+    "id": "gcores",
+    "name": "机核网",
+    "type": "rss",
+    "url": "https://www.gcores.com/rss",
+    "industry": "gaming",
+    "category": "gaming-cn-media",
+    "enabled": true,
+    "tier": 3
+  },
+  {
+    "id": "gamelook",
+    "name": "GameLook",
+    "type": "rss",
+    "url": "https://www.gamelook.com.cn/feed",
+    "industry": "gaming",
+    "category": "gaming-cn-media",
+    "enabled": false,
+    "tier": 2
+  },
+  {
+    "id": "gamersky-rsshub",
+    "name": "游民星空",
+    "type": "rss",
+    "url": "https://rsshub.app/gamersky/news",
+    "industry": "gaming",
+    "category": "gaming-cn-media",
+    "enabled": false,
+    "tier": 3
+  },
+  {
+    "id": "bilibili-game",
+    "name": "Bilibili 游戏区",
+    "type": "rss",
+    "url": "https://rsshub.app/bilibili/partion/4?limit=15",
+    "industry": "gaming",
+    "category": "gaming-cn-media",
+    "enabled": false,
+    "tier": 2
+  },
+  {
+    "id": "bilibili-game-direct",
+    "name": "B站游戏区(直连)",
+    "type": "bilibili-direct",
+    "url": "https://api.bilibili.com/x/web-interface/dynamic/region?ps=30&rid=4",
+    "industry": "gaming",
+    "category": "gaming-cn-media",
+    "enabled": false,
+    "tier": 2
+  },
+  {
+    "id": "deconstructoroffun",
+    "name": "Deconstructor of Fun",
+    "type": "rss",
+    "url": "https://www.deconstructoroffun.com/blog?format=rss",
+    "industry": "gaming",
+    "category": "gaming-wire",
+    "enabled": true,
+    "tier": 2
+  },
+  {
+    "id": "gamer-gnn",
+    "name": "巴哈姆特 GNN",
+    "type": "rss",
+    "url": "https://gnn.gamer.com.tw/rss.xml",
+    "industry": "gaming",
+    "category": "gaming-cn-media",
+    "enabled": true,
+    "tier": 3
+  },
+  {
+    "id": "3dmgame-news",
+    "name": "3DM游戏新闻",
+    "type": "rss",
+    "url": "https://rsshub.app/3dmgame/news",
+    "industry": "gaming",
+    "category": "gaming-cn-media",
+    "enabled": false,
+    "tier": 3
+  },
+  {
+    "id": "gamedaily",
+    "name": "游戏日报",
+    "type": "rss",
+    "url": "https://www.gamedaily.cn/feed",
+    "industry": "gaming",
+    "category": "gaming-cn-media",
+    "enabled": false,
+    "tier": 3
+  },
+  {
+    "id": "xiaohongshu-game",
+    "name": "小红书游戏KOL",
+    "type": "xiaohongshu",
+    "url": "",
+    "industry": "gaming",
+    "category": "gaming-kol",
+    "enabled": true,
+    "tier": 3,
+    "config": {
+      "note": "Cookie 约 1-2 周失效，需定期更新 XHS_COOKIE secret"
+    }
+  },
+  {
+    "id": "nadianshi",
+    "name": "手游那点事",
+    "type": "scrape",
+    "url": "https://www.nadianshi.com/",
+    "industry": "gaming",
+    "category": "gaming-cn-media",
+    "enabled": false,
+    "tier": 3
+  },
+  {
+    "id": "qimai-data",
+    "name": "七麦数据",
+    "type": "scrape",
+    "url": "https://www.qimai.cn/",
+    "industry": "gaming",
+    "category": "gaming-data",
+    "enabled": false,
+    "tier": 3
+  },
+  {
+    "id": "diandian-data",
+    "name": "点点数据",
+    "type": "scrape",
+    "url": "https://www.diandian.com/",
+    "industry": "gaming",
+    "category": "gaming-data",
+    "enabled": false,
+    "tier": 3
+  },
+  {
+    "id": "dataeye",
+    "name": "DataEye游戏观察",
+    "type": "scrape",
+    "url": "https://www.dataeye.com/",
+    "industry": "gaming",
+    "category": "gaming-data",
+    "enabled": false,
+    "tier": 3
+  },
+  {
+    "id": "gematsu",
+    "name": "Gematsu",
+    "type": "rss",
+    "url": "https://www.gematsu.com/feed",
+    "industry": "gaming",
+    "category": "gaming-new-release",
+    "enabled": true,
+    "config": {
+      "useCurl": "true"
+    },
+    "tier": 2
+  },
+  {
+    "id": "ign-news",
+    "name": "IGN News",
+    "type": "rss",
+    "url": "https://feeds.feedburner.com/ign/all",
+    "industry": "gaming",
+    "category": "gaming-new-release",
+    "enabled": true,
+    "config": {
+      "useCurl": "true"
+    },
+    "tier": 1
+  },
+  {
+    "id": "gamespot-news",
+    "name": "GameSpot News",
+    "type": "rss",
+    "url": "https://www.gamespot.com/feeds/news/",
+    "industry": "gaming",
+    "category": "gaming-new-release",
+    "enabled": true,
+    "tier": 2
+  },
+  {
+    "id": "playstation-blog",
+    "name": "PlayStation Blog",
+    "type": "rss",
+    "url": "https://blog.playstation.com/feed/",
+    "industry": "gaming",
+    "category": "gaming-new-release",
+    "enabled": false,
+    "tier": 3
+  },
+  {
+    "id": "nintendo-everything",
+    "name": "Nintendo Everything",
+    "type": "rss",
+    "url": "https://nintendoeverything.com/feed/",
+    "industry": "gaming",
+    "category": "gaming-new-release",
+    "enabled": true,
+    "tier": 3
+  },
+  {
+    "id": "toucharcade",
+    "name": "TouchArcade",
+    "type": "rss",
+    "url": "https://toucharcade.com/feed",
+    "industry": "gaming",
+    "category": "gaming-new-release",
+    "enabled": true,
+    "tier": 3
+  },
+  {
+    "id": "dualshockers",
+    "name": "DualShockers",
+    "type": "rss",
+    "url": "https://www.dualshockers.com/feed/",
+    "industry": "gaming",
+    "category": "gaming-new-release",
+    "enabled": true,
+    "tier": 3
+  },
+  {
+    "id": "steam-new-releases",
+    "name": "Steam 新游",
+    "type": "scrape",
+    "url": "https://store.steampowered.com/search/?filter=popularnew&sort_by=Released_DESC",
+    "industry": "gaming",
+    "category": "gaming-new-release",
+    "enabled": false,
+    "tier": 3
+  },
+  {
+    "id": "taptap-hot",
+    "name": "TapTap 热门",
+    "type": "scrape",
+    "url": "https://www.taptap.cn/top/download",
+    "industry": "gaming",
+    "category": "gaming-new-release",
+    "enabled": false,
+    "tier": 2,
+    "config": {
+      "note": "改用小红书TapTap官方号替代，搜索关键词已覆盖"
+    }
+  },
+  {
+    "id": "esports-insider",
+    "name": "Esports Insider",
+    "type": "rss",
+    "url": "https://esportsinsider.com/feed",
+    "industry": "gaming",
+    "category": "gaming-esports",
+    "enabled": true,
+    "tier": 2
+  },
+  {
+    "id": "hltv-news",
+    "name": "HLTV",
+    "type": "rss",
+    "url": "https://www.hltv.org/rss/news",
+    "industry": "gaming",
+    "category": "gaming-esports",
+    "enabled": false,
+    "tier": 2
+  },
+  {
+    "id": "wanplus-esports",
+    "name": "玩加电竞",
+    "type": "rss",
+    "url": "https://www.wanplus.com/rss",
+    "industry": "gaming",
+    "category": "gaming-esports",
+    "enabled": false,
+    "tier": 3
+  },
+  {
+    "id": "unity-blog",
+    "name": "Unity Blog",
+    "type": "rss",
+    "url": "https://blog.unity.com/feed",
+    "industry": "gaming",
+    "category": "gaming-dev",
+    "enabled": false,
+    "config": {
+      "useCurl": "true"
+    },
+    "tier": 2
+  },
+  {
+    "id": "unreal-blog",
+    "name": "Unreal Engine Blog",
+    "type": "rss",
+    "url": "https://www.unrealengine.com/en-US/blog/feed",
+    "industry": "gaming",
+    "category": "gaming-dev",
+    "enabled": false,
+    "config": {
+      "useCurl": "true"
+    },
+    "tier": 2
+  },
+  {
+    "id": "steamdb-updates",
+    "name": "SteamDB Updates",
+    "type": "scrape",
+    "url": "https://steamdb.info/upcoming/",
+    "industry": "gaming",
+    "category": "gaming-live-ops",
+    "enabled": false,
+    "tier": 3
+  },
+  {
+    "id": "gacha-updates",
+    "name": "手游大版本更新",
+    "type": "scrape",
+    "url": "",
+    "industry": "gaming",
+    "category": "gaming-live-ops",
+    "enabled": false,
+    "tier": 3
+  },
+  {
+    "id": "tencent-ir",
+    "name": "腾讯投资者关系",
+    "type": "scrape",
+    "url": "https://www.tencent.com/zh-cn/investors.html",
+    "industry": "gaming",
+    "category": "gaming-live-ops",
+    "enabled": false,
+    "tier": 3
+  },
+  {
+    "id": "netease-ir",
+    "name": "网易投资者关系",
+    "type": "scrape",
+    "url": "https://ir.netease.com/",
+    "industry": "gaming",
+    "category": "gaming-live-ops",
+    "enabled": false,
+    "tier": 3
+  },
+  {
+    "id": "bilibili-ir",
+    "name": "Bilibili投资者关系",
+    "type": "scrape",
+    "url": "https://ir.bilibili.com/",
+    "industry": "gaming",
+    "category": "gaming-live-ops",
+    "enabled": false,
+    "tier": 3
+  },
+  {
+    "id": "papegames-news",
+    "name": "叠纸游戏新闻",
+    "type": "api",
+    "url": "https://www.papegames.cn/api/news?page=1&pageSize=10",
+    "industry": "gaming",
+    "category": "gaming-cn-media",
+    "enabled": true,
+    "tier": 2,
+    "config": {
+      "note": "叠纸游戏官方新闻API, 更新频率低但内容权威"
+    }
+  },
+  {
+    "id": "nvidia-ai-blog",
+    "name": "NVIDIA AI Blog",
+    "type": "rss",
+    "url": "https://developer.nvidia.com/blog/feed/",
+    "industry": "ai",
+    "category": "ai-blog",
+    "enabled": true,
+    "tier": 1
+  },
+  {
+    "id": "mistral-blog",
+    "name": "Mistral AI Blog",
+    "type": "rss",
+    "url": "https://mistral.ai/feed/",
+    "industry": "ai",
+    "category": "ai-blog",
+    "enabled": false,
+    "tier": 2,
+    "config": {
+      "useCurl": "true"
+    }
+  },
+  {
+    "id": "huxiu-ai",
+    "name": "虎嗅 AI",
+    "type": "rss",
+    "url": "https://www.huxiu.com/rss/",
+    "industry": "ai",
+    "category": "ai-business",
+    "enabled": false,
+    "tier": 2
+  },
+  {
+    "id": "tmtpost-ai",
+    "name": "钛媒体 AI",
+    "type": "rss",
+    "url": "https://www.tmtpost.com/rss",
+    "industry": "ai",
+    "category": "ai-business",
+    "enabled": true,
+    "tier": 2
+  },
+  {
+    "id": "famitsu",
+    "name": "Famitsu",
+    "type": "rss",
+    "url": "https://www.famitsu.com/feed/",
+    "industry": "gaming",
+    "category": "gaming-wire",
+    "region": "jp",
+    "enabled": false,
+    "tier": 2,
+    "config": {
+      "useCurl": "true"
+    }
+  },
+  {
+    "id": "4gamer",
+    "name": "4Gamer",
+    "type": "rss",
+    "url": "https://www.4gamer.net/rss/index.xml",
+    "industry": "gaming",
+    "category": "gaming-wire",
+    "region": "jp",
+    "enabled": true,
+    "tier": 2,
+    "config": {
+      "useCurl": "true"
+    }
+  },
+  {
+    "id": "dengeki",
+    "name": "电击Online",
+    "type": "rss",
+    "url": "https://dengekionline.com/rss/index.xml",
+    "industry": "gaming",
+    "category": "gaming-wire",
+    "region": "jp",
+    "enabled": false,
+    "tier": 2,
+    "config": {
+      "useCurl": "true"
+    }
+  },
+  {
+    "id": "inven",
+    "name": "Inven",
+    "type": "rss",
+    "url": "https://www.inven.co.kr/rss/news.xml",
+    "industry": "gaming",
+    "category": "gaming-wire",
+    "region": "kr",
+    "enabled": false,
+    "tier": 2,
+    "config": {
+      "useCurl": "true"
+    }
+  },
+  {
+    "id": "automaton",
+    "name": "Automaton Media",
+    "type": "rss",
+    "url": "https://automaton-media.com/feed/",
+    "industry": "gaming",
+    "category": "gaming-wire",
+    "region": "jp",
+    "enabled": true,
+    "tier": 2
+  },
+  {
+    "id": "gamediscoverco",
+    "name": "GameDiscoverCo",
+    "type": "rss",
+    "url": "https://gamediscover.co/feed/",
+    "industry": "gaming",
+    "category": "gaming-wire",
+    "enabled": false,
+    "tier": 2
+  },
+  {
+    "id": "gameworldobserver",
+    "name": "Game World Observer",
+    "type": "rss",
+    "url": "https://gameworldobserver.com/feed/",
+    "industry": "gaming",
+    "category": "gaming-wire",
+    "enabled": true,
+    "tier": 3
+  },
+  {
+    "id": "github-trending-rss",
+    "name": "GitHub Trending (RSS)",
+    "type": "rss",
+    "url": "https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml",
+    "industry": "ai",
+    "category": "ai-open-source",
+    "enabled": true,
+    "tier": 3,
+    "config": {
+      "note": "第三方 RSS 桥接，比直接 scrape GitHub 更稳定"
+    }
+  },
+  {
+    "id": "hackaday",
+    "name": "Hackaday",
+    "type": "rss",
+    "url": "https://hackaday.com/feed/",
+    "industry": "ai",
+    "category": "ai-community",
+    "enabled": true,
+    "tier": 3
+  },
+  {
+    "id": "schneier-security",
+    "name": "Schneier on Security",
+    "type": "rss",
+    "url": "https://www.schneier.com/feed/atom/",
+    "industry": "ai",
+    "category": "ai-industry-media",
+    "enabled": true,
+    "tier": 2
+  },
+  {
+    "id": "nature",
+    "name": "Nature",
+    "type": "rss",
+    "url": "https://www.nature.com/nature.rss",
+    "industry": "ai",
+    "category": "ai-research",
+    "enabled": true,
+    "tier": 2
+  },
+  {
+    "id": "quanta-magazine",
+    "name": "Quanta Magazine",
+    "type": "rss",
+    "url": "https://api.quantamagazine.org/feed/",
+    "industry": "ai",
+    "category": "ai-research",
+    "enabled": true,
+    "tier": 2
+  },
+  {
+    "id": "bilibili-hot-search",
+    "name": "B站热搜",
+    "type": "newsnow",
+    "industry": "gaming",
+    "category": "gaming-cn-media",
+    "enabled": false,
+    "tier": 2,
+    "config": {
+      "note": "NewsNow 第三方 API，免 WBI 签名"
+    }
+  },
+  {
+    "id": "tieba",
+    "name": "贴吧热榜",
+    "type": "newsnow",
+    "industry": "gaming",
+    "category": "gaming-community",
+    "enabled": true,
+    "tier": 3
+  },
+  {
+    "id": "zhihu",
+    "name": "知乎热榜",
+    "type": "newsnow",
+    "industry": "ai",
+    "category": "ai-community",
+    "enabled": false,
+    "tier": 3
+  },
+  {
+    "id": "wallstreetcn-hot",
+    "name": "华尔街见闻",
+    "type": "newsnow",
+    "industry": "ai",
+    "category": "ai-business",
+    "enabled": true,
+    "tier": 2
+  },
+  {
+    "id": "cls-hot",
+    "name": "财联社热门",
+    "type": "newsnow",
+    "industry": "ai",
+    "category": "ai-business",
+    "enabled": true,
+    "tier": 2
+  },
+  {
+    "id": "ruanyifeng",
+    "name": "阮一峰的网络日志",
+    "type": "rss",
+    "url": "http://www.ruanyifeng.com/blog/atom.xml",
+    "industry": "ai",
+    "category": "ai-community",
+    "enabled": false,
+    "tier": 3,
+    "config": {
+      "note": "每周五更新科技随笔，中文技术圈影响力大"
+    }
+  }
+]
